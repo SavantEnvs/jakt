@@ -1,0 +1,10 @@
+/// Expect:
+/// - output: "70\n"
+
+fn actually_kinda_useless<comptime T>() -> i32 {
+    return T + 1
+}
+
+fn main() {
+    println("{}", actually_kinda_useless<comptime 69i32>())
+}

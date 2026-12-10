@@ -1,0 +1,10 @@
+/// Expect:
+/// - error: "Expected parameter\n"
+
+fn foo(anon = n: i32) {
+    println("{}", n)
+}
+
+fn main() {
+    foo(2)
+}

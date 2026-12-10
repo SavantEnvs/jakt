@@ -1,0 +1,15 @@
+/// Expect:
+/// - output: "333\n"
+
+fn foo() -> i64 {
+    // Even though we're in a block, since we're not redirecting control flow
+    // this is valid.
+    {
+        let foo = 111 + 222
+        return foo
+    }
+}
+
+fn main() {
+    println("{}", foo())
+}

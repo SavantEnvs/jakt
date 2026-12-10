@@ -1,0 +1,8 @@
+/// Expect:
+/// - error: "An 'if' block is not allowed to yield values"
+
+fn main() {
+    if true {
+        yield "foo"
+    }
+}

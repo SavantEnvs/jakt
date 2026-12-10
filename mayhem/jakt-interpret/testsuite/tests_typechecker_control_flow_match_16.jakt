@@ -1,0 +1,25 @@
+/// Expect:
+/// - output: "PASS\n"
+
+fn test(first: i64, second: i64) throws -> String {
+    loop {
+        match first {
+            1 => {
+                // Always transfer control (can break)
+                break
+            }
+            else => {
+                // Partially never return (can't break)
+                if second == 2 {
+                    abort()
+                }
+            }
+        }
+    }
+
+    return "PASS" // This should be reachable (in case first == 1)
+}
+
+fn main() {
+    println("{}", test(first: 1, second: 0))
+}

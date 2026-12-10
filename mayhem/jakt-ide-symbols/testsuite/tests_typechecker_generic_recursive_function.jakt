@@ -1,0 +1,18 @@
+/// Expect:
+/// - output: "103\ng\n"
+
+fn recurse<T>(anon i: T) -> T {
+    if i > 100 {
+        return i
+    }
+
+    return recurse(i+3)
+}
+
+fn main() {
+    let a = recurse(1)
+    let b = recurse('a')
+
+    println("{}", a)
+    println("{:c}", b)
+}

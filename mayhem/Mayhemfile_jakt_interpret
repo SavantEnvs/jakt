@@ -1,0 +1,8 @@
+project: savantenvs/jakt
+target: jakt-interpret
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/jakt-interpret/testsuite
+cmds:
+  - cmd: /mayhem/build/fuzz-install/bin/jakt -r @@
+    timeout: 10

@@ -1,0 +1,14 @@
+/// Expect:
+/// - error: "Unreachable code"
+
+fn test(anon mut argument: i64) -> String {
+    while true {
+        abort()
+    }
+
+    return "NOT PASSED" // This should not be reachable
+}
+
+fn main() {
+    println("{}", test(-1))
+}

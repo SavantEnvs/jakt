@@ -1,0 +1,29 @@
+/// Expect:
+/// - output: ""
+
+struct A {
+    field: B
+}
+
+class C {
+    field1: A
+    field2: B
+    field3: C
+}
+
+struct B {
+    field: MyEnum
+}
+
+enum MyEnum {
+    A(MyRecursiveEnum)
+}
+
+boxed enum MyRecursiveEnum {
+    A(MyRecursiveEnum)
+    B
+}
+
+fn main() {
+    // Should compile.
+}

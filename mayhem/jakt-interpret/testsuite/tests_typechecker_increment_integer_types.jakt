@@ -1,0 +1,49 @@
+/// Expect:
+/// - output: ""
+
+fn main() {
+    {
+        mut x = 0i8
+        x++
+    }
+    {
+        mut x = 0i16
+        x++
+    }
+    {
+        mut x = 0i32
+        x++
+    }
+    {
+        mut x = 0i64
+        x++
+    }
+    {
+        mut x = 0u8
+        x++
+    }
+    {
+        mut x = 0u16
+        x++
+    }
+    {
+        mut x = 0u32
+        x++
+    }
+    {
+        mut x = 0u64
+        x++
+    }
+    {
+        mut x = 0uz
+        x++
+    }
+    {
+        mut x: c_int = 0
+        x++
+    }
+    {
+        mut x: c_char = 0
+        x++
+    }
+}

@@ -1,0 +1,10 @@
+/// Expect:
+/// - output: "42\n"
+
+fn get_value<comptime N: i32>() -> i32 {
+    return N
+}
+
+fn main() {
+    println("{}", get_value<comptime 42i32>())
+}

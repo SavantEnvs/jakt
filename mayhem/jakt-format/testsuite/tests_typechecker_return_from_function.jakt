@@ -1,0 +1,10 @@
+/// Expect:
+/// - output: "1\n"
+
+fn foo() -> i32 {
+    return 1
+}
+
+fn main() {
+    println("{}", foo())
+}

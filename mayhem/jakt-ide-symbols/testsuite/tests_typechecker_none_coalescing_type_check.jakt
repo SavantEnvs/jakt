@@ -1,0 +1,8 @@
+/// Expect:
+/// - error: "None coalescing (??) with incompatible types (‘i64?’ and ‘String’)\n"
+
+fn main() {
+    let my_optional: i64? = 5
+    let y = my_optional ?? "hello"
+    println("{}", y)
+}

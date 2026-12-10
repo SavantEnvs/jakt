@@ -1,0 +1,8 @@
+project: savantenvs/jakt
+target: jakt-ide-symbols
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/jakt-ide-symbols/testsuite
+cmds:
+  - cmd: /mayhem/build/fuzz-install/bin/jakt --print-symbols @@
+    timeout: 10

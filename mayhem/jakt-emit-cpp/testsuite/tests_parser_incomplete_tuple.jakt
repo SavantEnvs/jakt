@@ -1,0 +1,6 @@
+/// Expect:
+/// - error: "Expected complete block"
+
+fn p() {
+    let x = (A,
+}
